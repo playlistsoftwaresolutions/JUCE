@@ -972,7 +972,6 @@ private:
     class ContentComponent;
     class TreeViewport;
     class TreeAccessibilityHandler;
-    struct InsertPoint;
 
     void itemsChanged() noexcept;
     void updateVisibleItems (std::optional<Point<int>> viewportPosition = {});
